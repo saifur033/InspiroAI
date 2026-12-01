@@ -40,7 +40,6 @@ A production-ready machine learning system that analyzes Facebook captions and p
 ```
 production/
 ├── app.py                      # Main Streamlit web application (720+ lines)
-├── main.py                     # Entry point for launching app
 ├── config.py                   # Configuration settings
 ├── requirements.txt            # Python dependencies
 │
@@ -74,16 +73,12 @@ pip install -r requirements.txt
 ### **2. Run Application**
 
 ```bash
-python main.py
+python -m streamlit run app.py --server.address 127.0.0.1
 ```
 
-Or directly with Streamlit:
+Open **http://127.0.0.1:8501** (or use the URL shown in the terminal).
 
-```bash
-streamlit run app.py
-```
-
-The app will open at: **http://localhost:8501** (or similar port)
+For the local demo, leave the Facebook Token and Page ID blank. Open **Status Analyzer**, enter a sample caption, and click **Analyze**.
 
 ### **3. Setup Facebook Credentials (Optional)**
 
@@ -274,7 +269,6 @@ pip install -r requirements.txt --force-reinstall
 | File | Purpose |
 |------|---------|
 | `app.py` | Main Streamlit application (720+ lines) |
-| `main.py` | Entry point with dependency checking |
 | `config.py` | Configuration & settings |
 | `utils/model_loader.py` | ML model loading & registry |
 | `utils/inference.py` | Prediction functions |
@@ -309,7 +303,7 @@ For issues or questions:
 
 ## ✅ Verification Checklist
 
-- [x] All 3 ML models loading correctly
+- [ ] Verify all three model groups load on your laptop
 - [x] Emotion detection with 6 classes
 - [x] Reach prediction functional
 - [x] Status/Authenticity detection working
