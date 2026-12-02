@@ -93,39 +93,11 @@
 
 ---
 
-# 📦 Installation
+## Local Demo
 
-### 1. Clone the Repository
-
-```bash
-git clone https://github.com/saifur033/InspiroAI.git
-cd InspiroAI
-```
-
-### 2. Install Dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-### 3. Configure Facebook API
-
-Get from Meta Developer:
-
-* Page Access Token
-* Page ID
-
-Enter these inside the app sidebar.
-
-### 4. Run the Application
-
-```bash
-cd production
-streamlit run app.py
-```
-
-App runs at:
-`http://localhost:8501`
+Follow the [local setup guide](production/README.md) to install the
+dependencies and start the Streamlit app. Leave the Facebook Token
+and Page ID blank, then try a sample caption in Status Analyzer.
 
 ---
 
